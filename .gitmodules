@@ -1,15 +1,3 @@
-[submodule "dart_core_toolkit"]
-	path = dart_core_toolkit
-	url = https://github.com/MannDangrechiya/dart_core_toolkit.git
 [submodule "flutter-universal"]
 	path = flutter-universal
 	url = https://github.com/MannDangrechiya/flutter-universal.git
-[submodule "flutter_book_viewer"]
-	path = flutter_book_viewer
-	url = https://github.com/MannDangrechiya/flutter_book_viewer.git
-[submodule "flutter_glass_ui"]
-	path = flutter_glass_ui
-	url = https://github.com/MannDangrechiya/flutter_glass_ui.git
-[submodule "flutter_network_kit"]
-	path = flutter_network_kit
-	url = https://github.com/MannDangrechiya/flutter_network_kit.git
